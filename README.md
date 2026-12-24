@@ -31,7 +31,7 @@ Each task is a long-horizon engineering job (multi-file, 1–4 hours of agent wo
 
 ## Status
 
-Started December 2026. First baseline published 2026-12-24: 4 seed tasks run as locked-test fixtures, 4/4 verified completion, 0 scope violations — see reports/baseline-2026-12-24.md and raw records in runs/baseline-2026-12-24.jsonl. No frontier-model results are claimed; every published number links to its raw run record.
+Started December 2026. Baseline published 2026-12-24: all 12 seed tasks run as locked-test fixtures, 12/12 verified completion, 0 scope violations, 0 interventions — see reports/baseline-2026-12-24.md, reports/baseline-2026-12-24-part2.md and raw records in runs/. No frontier-model results are claimed; every published number links to its raw run record.
 
 ## Failure taxonomy
 
