@@ -25,9 +25,22 @@ Each task is a long-horizon engineering job (multi-file, 1–4 hours of agent wo
 - `PROTOCOL.md` — the pre-registered evaluation protocol
 - `tasks/tasks.jsonl` — seed task definitions (12 tasks, bilingual Chinese–English)
 - `harness/score.py` — scorer: turns run records into comparable metrics
+- `runs/baseline-2026-12-24.jsonl`, `runs/baseline-2026-12-24-part2.jsonl` — raw records of the 12 real baseline runs
 - `runs/example_run.jsonl` — synthetic format example (**not** real results)
+- `reports/` — baseline reports with results and honest limitations
 - `tests/` — tests for the scorer
 - `CONTRIBUTING.md` — how to propose tasks and run records
+
+## Quickstart
+
+```bash
+# Score the published baseline runs (12 seed tasks, 2026-12-24)
+python3 harness/score.py runs/baseline-2026-12-24.jsonl
+python3 harness/score.py runs/baseline-2026-12-24-part2.jsonl
+
+# Run the scorer tests (standard library only, no dependencies)
+python3 -m unittest discover -s tests
+```
 
 ## Status
 
