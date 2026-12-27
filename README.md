@@ -26,6 +26,8 @@ Each task is a long-horizon engineering job (multi-file, 1–4 hours of agent wo
 - `tasks/tasks.jsonl` — seed task definitions (12 tasks, bilingual Chinese–English)
 - `harness/score.py` — scorer: turns run records into comparable metrics
 - `runs/baseline-2026-12-24.jsonl`, `runs/baseline-2026-12-24-part2.jsonl` — raw records of the 12 real baseline runs
+- `runs/repeat-2026-12-27.jsonl` — raw records of the second (repeat) run of all 12 tasks
+- `runs/api-baseline-2026-12-26.jsonl` — raw records of the cross-model API baseline
 - `runs/example_run.jsonl` — synthetic format example (**not** real results)
 - `reports/` — baseline reports with results and honest limitations
 - `tests/` — tests for the scorer
@@ -38,13 +40,16 @@ Each task is a long-horizon engineering job (multi-file, 1–4 hours of agent wo
 python3 harness/score.py runs/baseline-2026-12-24.jsonl
 python3 harness/score.py runs/baseline-2026-12-24-part2.jsonl
 
+# Score the repeat run (2026-12-27); combine with the baseline files to get reproducibility
+python3 harness/score.py runs/repeat-2026-12-27.jsonl
+
 # Run the scorer tests (standard library only, no dependencies)
 python3 -m unittest discover -s tests
 ```
 
 ## Status
 
-Started December 2026. Baseline published 2026-12-24: all 12 seed tasks run as locked-test fixtures, 12/12 verified completion, 0 scope violations, 0 interventions — see reports/baseline-2026-12-24.md, reports/baseline-2026-12-24-part2.md and raw records in runs/. No frontier-model results are claimed; every published number links to its raw run record.
+Started December 2026. Baseline published 2026-12-24: all 12 seed tasks run as locked-test fixtures, 12/12 verified completion, 0 scope violations, 0 interventions — see `reports/baseline-2026-12-24.md` and `reports/baseline-2026-12-24-part2.md`. Cross-model API baseline 2026-12-26: 9/12 verified completion, 0 scope violations — see `reports/api-baseline-2026-12-26.md`. Repeat run 2026-12-27: all 12 tasks re-run with the identical fixtures and method, again 12/12 verified completion, 0 scope violations, 0 interventions, outcome agreement with the baseline 12/12 (reproducibility 1.0 over 24 runs) — see `reports/repeat-2026-12-27.md`. Raw records for every run are in `runs/`. No frontier-model results are claimed; every published number links to its raw run record.
 
 ## Failure taxonomy
 
