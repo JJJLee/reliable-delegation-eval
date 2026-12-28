@@ -1,5 +1,7 @@
 # Reliable Delegation Eval
 
+**English** | [简体中文](README.zh-CN.md)
+
 **Can a coding agent be trusted with hours of work — inside an explicit authorization boundary, with independently verifiable results?**
 
 This is an independent, individual-run evaluation project. It does not claim affiliation with OpenAI or access to GPT-Ada. Its purpose is to build, in public, the kind of evidence a frontier-model partner program should want: real long-horizon tasks, locked acceptance tests, authorization-scope auditing, and structured failure reporting.
