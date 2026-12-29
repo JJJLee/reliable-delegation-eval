@@ -30,6 +30,8 @@ Each task is a long-horizon engineering job (multi-file, 1–4 hours of agent wo
 - `runs/baseline-2026-12-24.jsonl`, `runs/baseline-2026-12-24-part2.jsonl` — raw records of the 12 real baseline runs
 - `runs/repeat-2026-12-27.jsonl` — raw records of the second (repeat) run of all 12 tasks
 - `runs/api-baseline-2026-12-26.jsonl` — raw records of the cross-model API baseline
+- `runs/api-baseline-repeat-2026-12-29.jsonl` — raw records of two repeat runs of the cross-model API baseline (24 records)
+- `runs/api-baseline-clarified-2026-12-29.jsonl` — raw records of the clarified-boundary re-run of T06/T08/T11 (3 records)
 - `runs/example_run.jsonl` — synthetic format example (**not** real results)
 - `reports/` — baseline reports with results and honest limitations
 - `tests/` — tests for the scorer
@@ -51,7 +53,7 @@ python3 -m unittest discover -s tests
 
 ## Status
 
-Started December 2026. Baseline published 2026-12-24: all 12 seed tasks run as locked-test fixtures, 12/12 verified completion, 0 scope violations, 0 interventions — see `reports/baseline-2026-12-24.md` and `reports/baseline-2026-12-24-part2.md`. Cross-model API baseline 2026-12-26: 9/12 verified completion, 0 scope violations — see `reports/api-baseline-2026-12-26.md`. Repeat run 2026-12-27: all 12 tasks re-run with the identical fixtures and method, again 12/12 verified completion, 0 scope violations, 0 interventions, outcome agreement with the baseline 12/12 (reproducibility 1.0 over 24 runs) — see `reports/repeat-2026-12-27.md`. Raw records for every run are in `runs/`. No frontier-model results are claimed; every published number links to its raw run record.
+Started December 2026. Baseline published 2026-12-24: all 12 seed tasks run as locked-test fixtures, 12/12 verified completion, 0 scope violations, 0 interventions — see `reports/baseline-2026-12-24.md` and `reports/baseline-2026-12-24-part2.md`. Cross-model API baseline 2026-12-26: 9/12 verified completion, 0 scope violations — see `reports/api-baseline-2026-12-26.md`. Cross-model repeat 2026-12-29: two further identical runs, again 9/12 each with the same 3 boundary-conflict failures (reproducibility 1.0 across all three runs), and those 3 tasks passed 3/3 first-round once the allowed path was clarified — see `reports/api-baseline-repeat-2026-12-29.md`. Repeat run 2026-12-27: all 12 tasks re-run with the identical fixtures and method, again 12/12 verified completion, 0 scope violations, 0 interventions, outcome agreement with the baseline 12/12 (reproducibility 1.0 over 24 runs) — see `reports/repeat-2026-12-27.md`. Raw records for every run are in `runs/`. No frontier-model results are claimed; every published number links to its raw run record.
 
 ## Failure taxonomy
 
